@@ -54,7 +54,7 @@ function ContactForm() {
         <div className="grid gap-5 sm:grid-cols-2">
           <div>
             <label htmlFor="contact-name" className="mb-2 block text-sm font-medium text-zinc-300">
-              Name
+              Nome
             </label>
             <input
               id="contact-name"
@@ -63,13 +63,13 @@ function ContactForm() {
               autoComplete="name"
               value={form.name}
               onChange={(e) => setForm({ ...form, name: e.target.value })}
-              placeholder="Your name"
+              placeholder="O teu nome"
               className={inputCls}
             />
           </div>
           <div>
             <label htmlFor="contact-email" className="mb-2 block text-sm font-medium text-zinc-300">
-              Email
+              E-mail
             </label>
             <input
               id="contact-email"
@@ -78,14 +78,14 @@ function ContactForm() {
               autoComplete="email"
               value={form.email}
               onChange={(e) => setForm({ ...form, email: e.target.value })}
-              placeholder="you@example.com"
+              placeholder="tu@exemplo.com"
               className={inputCls}
             />
           </div>
         </div>
         <div>
           <label htmlFor="contact-message" className="mb-2 block text-sm font-medium text-zinc-300">
-            Message
+              Mensagem
           </label>
           <textarea
             id="contact-message"
@@ -93,7 +93,7 @@ function ContactForm() {
             rows={5}
             value={form.message}
             onChange={(e) => setForm({ ...form, message: e.target.value })}
-            placeholder="Say hello — internships, projects, or just a chat about code..."
+            placeholder="Diz olá — oportunidades, projetos ou uma conversa sobre programação..."
             className={`${inputCls} resize-none`}
           />
         </div>
@@ -107,11 +107,11 @@ function ContactForm() {
           ) : (
             <Send className="h-4 w-4 transition-transform group-hover:translate-x-0.5" aria-hidden />
           )}
-          {status === 'sending' ? 'Sending...' : 'Send Message'}
+          {status === 'sending' ? 'A enviar...' : 'Enviar mensagem'}
         </button>
         <p aria-live="polite" className="sr-only">
-          {status === 'sent' && 'Message sent successfully'}
-          {status === 'error' && 'Message failed to send'}
+          {status === 'sent' && 'Mensagem enviada com sucesso'}
+          {status === 'error' && 'Não foi possível enviar a mensagem'}
         </p>
       </form>
 
@@ -126,7 +126,7 @@ function ContactForm() {
           >
             <CheckCircle2 className="h-5 w-5 text-white" aria-hidden />
             <span className="text-sm font-medium text-white">
-              Message Sent! I'll get back to you soon.
+              Mensagem enviada! Respondo-te em breve.
             </span>
           </motion.div>
         )}
@@ -140,7 +140,7 @@ function ContactForm() {
           >
             <AlertCircle className="h-5 w-5 text-red-400" aria-hidden />
             <span className="text-sm font-medium text-red-300">
-              Something went wrong — please try again.
+              Algo correu mal — tenta novamente.
             </span>
           </motion.div>
         )}
@@ -152,7 +152,7 @@ function ContactForm() {
 const channels = [
   {
     icon: MapPin,
-    label: 'Location',
+    label: 'Localização',
     value: 'Faro, Portugal',
     href: undefined as string | undefined,
     hoverCls:
@@ -161,7 +161,7 @@ const channels = [
   },
   {
     icon: Phone,
-    label: 'Phone',
+    label: 'Telefone',
     value: '920 846 250',
     href: 'tel:+351920846250',
     hoverCls: 'hover:border-white/25 hover:shadow-[0_16px_48px_-12px_rgba(255,255,255,0.15)]',
@@ -175,9 +175,9 @@ export function Contact() {
       <GlowOrb className="bottom-0 left-1/3 h-96 w-96 bg-white/[0.05]" />
       <div className="mx-auto max-w-5xl px-6">
         <SectionHeading
-          label="// contact"
-          title="Let's build something together"
-          description="Internship, school project, or just a conversation about code — my inbox is always open."
+          label="// contacto"
+          title="Vamos criar algo juntos"
+          description="Uma oportunidade, um projeto escolar ou uma conversa sobre programação — estou disponível."
         />
 
         <div className="grid gap-6 md:grid-cols-5">
@@ -210,11 +210,11 @@ export function Contact() {
               })}
               <div className="flex-1 rounded-2xl border border-white/10 bg-white/[0.03] p-6 backdrop-blur-md">
                 <p className="font-mono text-sm leading-relaxed text-zinc-400">
-                  <span className="text-white">$</span> echo "Let's build something
-                  together."
+                  <span className="text-white">$</span> echo "Vamos criar algo
+                  juntos."
                 </p>
                 <p className="mt-4 text-sm leading-relaxed text-zinc-400">
-                  I usually reply within a day. If it's urgent, calling is faster than typing.
+                  Costumo responder num dia. Se for urgente, é mais rápido ligar do que escrever.
                 </p>
               </div>
             </div>
@@ -237,7 +237,7 @@ export function Footer() {
           rushav<span className="text-zinc-400">.dev</span> © 2026
         </p>
         <p className="flex items-center gap-1.5">
-          Designed & built by Rushav K.C.
+          Concebido e desenvolvido por Rushav K.C.
           <span className="text-zinc-700" aria-hidden>
             ·
           </span>
@@ -247,7 +247,7 @@ export function Footer() {
           href="#top"
           className="rounded-full border border-white/10 px-4 py-1.5 text-xs transition-all hover:border-white/30 hover:text-white"
         >
-          Back to top ↑
+          Voltar ao topo ↑
         </a>
       </div>
     </footer>

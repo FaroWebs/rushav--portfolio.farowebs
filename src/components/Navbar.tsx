@@ -3,10 +3,10 @@ import { motion, AnimatePresence, useScroll, useSpring } from 'framer-motion';
 import { Menu, X, ArrowUpRight } from 'lucide-react';
 
 const links = [
-  { label: 'About', href: '#about', id: 'about' },
-  { label: 'Experience', href: '#experience', id: 'experience' },
-  { label: 'Skills', href: '#skills', id: 'skills' },
-  { label: 'Contact', href: '#contact', id: 'contact' },
+  { label: 'Sobre mim', href: '#about', id: 'about' },
+  { label: 'Percurso', href: '#experience', id: 'experience' },
+  { label: 'Competências', href: '#skills', id: 'skills' },
+  { label: 'Contacto', href: '#contact', id: 'contact' },
 ];
 
 export function Navbar() {
@@ -51,12 +51,12 @@ export function Navbar() {
         style={{ scaleX: progress }}
         className="aurora-line absolute inset-x-0 top-0 h-[2px] origin-left"
       />
-      <nav className="mx-auto flex h-16 max-w-6xl items-center justify-between px-6" aria-label="Main">
+      <nav className="mx-auto flex h-16 max-w-6xl items-center justify-between px-6" aria-label="Navegação principal">
         <a href="#top" className="group flex items-center gap-2.5">
           <span className="relative flex h-9 w-9 shrink-0 overflow-hidden rounded-full border border-white/30 bg-zinc-800 shadow-[0_0_18px_rgba(255,255,255,0.12)] transition-all duration-300 group-hover:scale-110 group-hover:border-white/70">
             <img
               src={`${import.meta.env.BASE_URL}icon.jpg`}
-              alt="Rushav K.C. logo"
+              alt="Logótipo de Rushav K.C."
               className="h-full w-full object-cover grayscale contrast-125"
             />
           </span>
@@ -89,7 +89,7 @@ export function Navbar() {
             href="#contact"
             className="group ml-3 inline-flex items-center gap-1.5 rounded-full bg-white px-5 py-2 text-sm font-semibold text-[#09090b] transition-all hover:bg-zinc-200 hover:shadow-[0_0_28px_rgba(255,255,255,0.25)]"
           >
-            Hire me
+            Contacta-me
             <ArrowUpRight className="h-3.5 w-3.5 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
           </a>
         </div>
@@ -97,7 +97,7 @@ export function Navbar() {
         <button
           className="rounded-lg p-2 text-zinc-300 transition-colors hover:bg-white/5 hover:text-white md:hidden"
           onClick={() => setOpen(!open)}
-          aria-label={open ? 'Close menu' : 'Open menu'}
+          aria-label={open ? 'Fechar menu' : 'Abrir menu'}
           aria-expanded={open}
         >
           {open ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
@@ -129,7 +129,7 @@ export function Navbar() {
                 onClick={() => setOpen(false)}
                 className="mt-2 rounded-lg bg-white px-3 py-2.5 text-center font-semibold text-[#09090b]"
               >
-                Hire me
+                Contacta-me
               </a>
             </div>
           </motion.div>

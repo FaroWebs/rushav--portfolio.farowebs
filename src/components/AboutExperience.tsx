@@ -11,10 +11,10 @@ import {
 } from 'lucide-react';
 
 const traits = [
-  { icon: Zap, label: 'Fast Learner' },
-  { icon: MessageSquare, label: 'Great Communicator' },
-  { icon: Users, label: 'Team Player' },
-  { icon: Sparkles, label: 'Always Curious' },
+  { icon: Zap, label: 'Aprendo depressa' },
+  { icon: MessageSquare, label: 'Boa comunicação' },
+  { icon: Users, label: 'Espírito de equipa' },
+  { icon: Sparkles, label: 'Sempre curioso' },
 ];
 
 export function About() {
@@ -23,9 +23,9 @@ export function About() {
       <GlowOrb className="left-1/2 top-0 h-72 w-72 -translate-x-1/2 bg-white/[0.04]" />
       <div className="mx-auto max-w-4xl px-6">
         <SectionHeading
-          label="// about-me"
-          title="A student who builds, plays, and learns fast"
-          description="Get to know the person behind the code — where I am, what I'm studying, and how I work with people."
+          label="// sobre-mim"
+          title="Um estudante que cria, joga e aprende depressa"
+          description="Conhece a pessoa por detrás do código: onde vivo, o que estudo e como gosto de trabalhar em equipa."
         />
 
         <Reveal>
@@ -39,22 +39,19 @@ export function About() {
               </div>
               <div className="space-y-5">
                 <p className="text-lg leading-relaxed text-zinc-300 md:text-xl">
-                  I'm <span className="font-semibold text-white">16 years old</span>, currently
+                  Tenho <span className="font-semibold text-white">16 anos</span> e estou a estudar atualmente
                   studying in the{' '}
                   <span className="font-medium text-white">
                     Curso Profissional de Programação
                   </span>{' '}
-                  at{' '}
+                  na{' '}
                   <span className="font-medium text-white">
                     Escola Secundária Tomás Cabreira
                   </span>{' '}
-                  in Faro, Portugal. I'm fascinated by how software shapes the world around us — and
-                  I'm always excited to learn something new.
+                  em Faro. Fascina-me a forma como o software transforma o mundo à nossa volta e estou sempre entusiasmado por aprender algo novo.
                 </p>
                 <p className="leading-relaxed text-zinc-400">
-                  I pick up new tools quickly, communicate clearly, and genuinely enjoy working in a
-                  team — whether that's on a school project or collaborating on the job. For me,
-                  technology and people go hand in hand.
+                  Aprendo rapidamente a utilizar novas ferramentas, comunico com clareza e gosto de trabalhar em equipa — tanto em projetos escolares como no trabalho. Para mim, a tecnologia e as pessoas caminham juntas.
                 </p>
                 <div className="flex flex-wrap gap-3 pt-2">
                   {traits.map(({ icon: Icon, label }) => (
@@ -77,30 +74,30 @@ const timeline = [
   {
     icon: GraduationCap,
     accent: 'white' as const,
-    badge: 'Currently attending',
+    badge: 'A frequentar',
     badgeCls: 'border-white/20 bg-white/10 text-white',
     iconCls: 'border-white/15 bg-white/[0.07] text-white',
     title: 'Curso Profissional de Programação',
-    subtitle: '11th Grade',
+    subtitle: '11.º ano',
     place: 'Escola Secundária Tomás Cabreira, Faro, Portugal',
     description:
-      'Hands-on vocational program covering programming fundamentals, computing, and real-world projects — where I turn curiosity into practical skills every day.',
+      'Curso profissional com uma abordagem prática à programação, à informática e a projetos reais — onde transformo a curiosidade em competências todos os dias.',
     bullets: [],
   },
   {
     icon: Store,
     accent: 'zinc' as const,
-    badge: 'Part-time',
+    badge: 'A tempo parcial',
     badgeCls: 'border-white/20 bg-white/10 text-white',
     iconCls: 'border-white/15 bg-white/[0.07] text-white',
-    title: 'Part-Time Team Member',
+    title: 'Colaborador a tempo parcial',
     subtitle: 'Poke House',
     place: 'Fórum Algarve, Faro, Portugal',
     description: '',
     bullets: [
-      'Delivering customer service excellence in every interaction.',
-      'Thriving in a fast-paced environment and adapting on the fly.',
-      'Collaborating closely with the team to keep service running smoothly.',
+      'Presto um atendimento cuidado e atencioso a cada cliente.',
+      'Adapto-me a um ambiente dinâmico e a novas situações.',
+      'Colaboro com a equipa para garantir um serviço organizado e eficiente.',
     ],
   },
 ];
@@ -111,9 +108,9 @@ export function Experience() {
       <GlowOrb className="right-[10%] top-1/4 h-80 w-80 bg-white/[0.04]" />
       <div className="mx-auto max-w-6xl px-6">
         <SectionHeading
-          label="// journey"
-          title="Education & Experience"
-          description="Classroom and workplace — two environments where I learn, contribute, and grow."
+          label="// percurso"
+          title="Formação e experiência"
+          description="A escola e o trabalho são dois espaços onde aprendo, contribuo e evoluo."
         />
 
         <div className="relative grid gap-6 md:grid-cols-2">

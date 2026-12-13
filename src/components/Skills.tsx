@@ -3,23 +3,23 @@ import { Reveal, SectionHeading, GlassCard, CardSheen, GlowOrb } from './Shared'
 import { Zap, Users, MessageSquare, Laptop, Trophy, Dumbbell } from 'lucide-react';
 
 const strengths = [
-  { icon: Laptop, label: 'Basic IT & Computing', desc: 'Comfortable with hardware, software, and everyday tools' },
-  { icon: Zap, label: 'Fast Learner', desc: 'New concepts and tools click quickly' },
-  { icon: Users, label: 'Teamwork', desc: 'Better outcomes, built together' },
-  { icon: MessageSquare, label: 'People Skills', desc: 'Clear, friendly, and confident communication' },
+  { icon: Laptop, label: 'Informática', desc: 'À vontade com hardware, software e ferramentas do dia a dia' },
+  { icon: Zap, label: 'Aprendo depressa', desc: 'Assimilo rapidamente novos conceitos e ferramentas' },
+  { icon: Users, label: 'Trabalho em equipa', desc: 'Em conjunto, conseguimos melhores resultados' },
+  { icon: MessageSquare, label: 'Comunicação', desc: 'Comunico de forma clara, simpática e confiante' },
 ];
 
 const languages = [
-  { name: 'Nepali', level: 'Native', pct: 100 },
-  { name: 'English', level: 'Very Good', pct: 90 },
-  { name: 'Hindi', level: 'Good', pct: 80 },
-  { name: 'Portuguese', level: 'Good', pct: 80 },
+  { name: 'Nepalês', level: 'Nativo', pct: 100 },
+  { name: 'Inglês', level: 'Muito bom', pct: 90 },
+  { name: 'Hindi', level: 'Bom', pct: 80 },
+  { name: 'Português', level: 'Bom', pct: 80 },
 ];
 
 const interests = [
-  { icon: Laptop, label: 'Computers', desc: 'How things work, inside and out' },
-  { icon: Trophy, label: 'Football', desc: 'Team play and healthy competition' },
-  { icon: Dumbbell, label: 'Athletics', desc: 'Discipline and pushing limits' },
+  { icon: Laptop, label: 'Computadores', desc: 'Perceber como tudo funciona, por dentro e por fora' },
+  { icon: Trophy, label: 'Futebol', desc: 'Jogo de equipa e competição saudável' },
+  { icon: Dumbbell, label: 'Atletismo', desc: 'Disciplina e vontade de superar limites' },
 ];
 
 export function Skills() {
@@ -28,9 +28,9 @@ export function Skills() {
       <GlowOrb className="right-[8%] top-1/3 h-80 w-80 bg-white/[0.04]" />
       <div className="mx-auto max-w-6xl px-6">
         <SectionHeading
-          label="// stack"
-          title="Skills, Languages & Interests"
-          description="A snapshot of what I bring to a team — in the classroom, at work, and beyond."
+          label="// competências"
+          title="Competências, línguas e interesses"
+          description="Um resumo daquilo que posso trazer para uma equipa — na escola, no trabalho e fora deles."
         />
 
         <div className="grid gap-6 md:grid-cols-3">
@@ -38,7 +38,7 @@ export function Skills() {
             <GlassCard className="h-full p-8 md:p-9">
               <CardSheen />
               <h3 className="mb-7 font-mono text-xs font-semibold uppercase tracking-[0.2em] text-zinc-400">
-                Core Strengths
+                Principais competências
               </h3>
               <div className="grid gap-4 sm:grid-cols-2">
                 {strengths.map(({ icon: Icon, label, desc }) => (
@@ -61,7 +61,7 @@ export function Skills() {
             <GlassCard className="h-full p-8 md:p-9">
               <CardSheen />
               <h3 className="mb-7 font-mono text-xs font-semibold uppercase tracking-[0.2em] text-zinc-400">
-                Interests
+                Interesses
               </h3>
               <div className="flex flex-col gap-4">
                 {interests.map(({ icon: Icon, label, desc }) => (
@@ -87,9 +87,9 @@ export function Skills() {
               <CardSheen />
               <div className="mb-8 flex flex-wrap items-baseline justify-between gap-2">
                 <h3 className="font-mono text-xs font-semibold uppercase tracking-[0.2em] text-zinc-400">
-                  Languages Spoken
+                  Línguas faladas
                 </h3>
-                <p className="font-mono text-xs text-zinc-500">4 languages · 1 classroom · endless conversations</p>
+                <p className="font-mono text-xs text-zinc-500">4 línguas · muitas conversas</p>
               </div>
               <div className="grid gap-x-12 gap-y-8 sm:grid-cols-2">
                 {languages.map((lang, i) => (
@@ -104,7 +104,7 @@ export function Skills() {
                       aria-valuenow={lang.pct}
                       aria-valuemin={0}
                       aria-valuemax={100}
-                      aria-label={`${lang.name} proficiency: ${lang.level}`}
+                      aria-label={`Nível de ${lang.name}: ${lang.level}`}
                     >
                       <motion.div
                         initial={{ width: 0 }}

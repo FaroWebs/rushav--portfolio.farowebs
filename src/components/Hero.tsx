@@ -18,15 +18,15 @@ const codeLines = [
   {
     n: 3,
     parts: [
-      { t: '  "role"', c: 'text-zinc-400' },
+      { t: '  "função"', c: 'text-zinc-400' },
       { t: ': ', c: 'text-zinc-600' },
-      { t: '"Programming Student"', c: 'text-white' },
+      { t: '"Estudante de programação"', c: 'text-white' },
     ],
   },
   {
     n: 4,
     parts: [
-      { t: '  "age"', c: 'text-zinc-400' },
+      { t: '  "idade"', c: 'text-zinc-400' },
       { t: ': ', c: 'text-zinc-600' },
       { t: '16,', c: 'text-zinc-300' },
     ],
@@ -34,7 +34,7 @@ const codeLines = [
   {
     n: 5,
     parts: [
-      { t: '  "school"', c: 'text-zinc-400' },
+      { t: '  "escola"', c: 'text-zinc-400' },
       { t: ': ', c: 'text-zinc-600' },
       { t: '"Tomás Cabreira"', c: 'text-white' },
     ],
@@ -42,7 +42,7 @@ const codeLines = [
   {
     n: 6,
     parts: [
-      { t: '  "location"', c: 'text-zinc-400' },
+      { t: '  "localização"', c: 'text-zinc-400' },
       { t: ': ', c: 'text-zinc-600' },
       { t: '"Faro, PT"', c: 'text-white' },
     ],
@@ -50,7 +50,7 @@ const codeLines = [
   {
     n: 7,
     parts: [
-      { t: '  "languages"', c: 'text-zinc-400' },
+      { t: '  "idiomas"', c: 'text-zinc-400' },
       { t: ': ', c: 'text-zinc-600' },
       { t: '4,', c: 'text-zinc-300' },
       { t: ' // spoken', c: 'text-zinc-600 italic' },
@@ -59,7 +59,7 @@ const codeLines = [
   {
     n: 8,
     parts: [
-      { t: '  "mindset"', c: 'text-zinc-400' },
+      { t: '  "atitude"', c: 'text-zinc-400' },
       { t: ': ', c: 'text-zinc-600' },
       { t: '"always learning"', c: 'text-white' },
     ],
@@ -83,7 +83,7 @@ function EditorCard() {
           <span className="h-3 w-3 rounded-full bg-zinc-700" />
           <span className="h-3 w-3 rounded-full bg-zinc-600" />
           <span className="h-3 w-3 rounded-full bg-white" />
-          <span className="ml-3 font-mono text-xs text-zinc-500">rushav@portfolio ~ profile.json</span>
+          <span className="ml-3 font-mono text-xs text-zinc-500">rushav@portfolio ~ perfil.json</span>
           <span className="ml-auto font-mono text-[10px] text-zinc-600">UTF-8</span>
         </div>
         <div className="relative p-5 font-mono text-[13px] leading-7">
@@ -118,9 +118,9 @@ function EditorCard() {
 }
 
 const stats = [
-  { value: '16', label: 'Years old' },
-  { value: '4', label: 'Languages spoken' },
-  { value: '11º', label: 'Grade — Prog. course' },
+  { value: '16', label: 'Anos' },
+  { value: '4', label: 'Línguas faladas' },
+  { value: '11.º', label: 'Ano — curso de prog.' },
 ];
 
 export function Hero() {
@@ -153,7 +153,7 @@ export function Hero() {
                 <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-white opacity-75" />
                 <span className="relative inline-flex h-2 w-2 rounded-full bg-white" />
               </span>
-              Available for opportunities
+              Disponível para oportunidades
               <span className="text-zinc-600" aria-hidden>
                 •
               </span>
@@ -167,7 +167,7 @@ export function Hero() {
               transition={{ duration: 0.75, delay: 0.1, ease: EASE }}
               className="text-[2.75rem] font-extrabold leading-[1.08] tracking-tight text-white md:text-6xl lg:text-[4.25rem]"
             >
-              Hi, I'm{' '}
+              Olá, sou o{' '}
               <span className="gradient-text">
                 Rushav K.C.
               </span>
@@ -179,8 +179,8 @@ export function Hero() {
               transition={{ duration: 0.75, delay: 0.2, ease: EASE }}
               className="mx-auto mt-6 max-w-lg text-lg leading-relaxed text-zinc-400 md:text-xl lg:mx-0"
             >
-              11th-Grade Programming Student passionate about computers, software, and continuous
-              learning.
+              Estudante do 11.º ano no curso de programação, apaixonado por computadores, software e
+              aprendizagem contínua.
             </motion.p>
 
             <motion.div
@@ -194,14 +194,14 @@ export function Hero() {
                 className="group inline-flex items-center gap-2 rounded-full bg-white px-7 py-3.5 font-semibold text-[#09090b] transition-all duration-300 hover:-translate-y-0.5 hover:bg-zinc-200 hover:shadow-[0_0_48px_rgba(255,255,255,0.3)]"
               >
                 <Mail className="h-4 w-4 transition-transform group-hover:-rotate-12" aria-hidden />
-                Contact Me
+                Contacta-me
               </a>
               <a
                 href="#experience"
                 className="inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/[0.04] px-7 py-3.5 font-semibold text-zinc-200 backdrop-blur-md transition-all duration-300 hover:-translate-y-0.5 hover:border-white/40 hover:text-white hover:shadow-[0_0_28px_rgba(255,255,255,0.15)]"
               >
                 <FolderOpen className="h-4 w-4" aria-hidden />
-                View Background
+                Ver o meu percurso
               </a>
             </motion.div>
 
