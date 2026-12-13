@@ -1,0 +1,64 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 96px;
+  }
+
+  body {
+    @apply bg-[#09090b] text-zinc-100 antialiased overflow-x-hidden;
+    text-rendering: optimizeLegibility;
+    background-image: radial-gradient(ellipse at 50% -20%, rgba(34,211,238,.09), transparent 55%), radial-gradient(ellipse at 100% 50%, rgba(139,92,246,.055), transparent 45%);
+  }
+
+  .ambient-grid { position: fixed; inset: 0; z-index: 0; pointer-events: none; opacity: .14; background-image: linear-gradient(rgba(255,255,255,.07) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.07) 1px, transparent 1px); background-size: 64px 64px; mask-image: linear-gradient(to bottom, black, transparent 85%); }
+  #root > div > header, #root > div > main, #root > div > footer { position: relative; z-index: 1; }
+  .pointer-aura { position: fixed; z-index: 0; top: -220px; left: -220px; width: 440px; height: 440px; border-radius: 9999px; pointer-events: none; background: radial-gradient(circle, rgba(34,211,238,.065), rgba(139,92,246,.025) 38%, transparent 70%); will-change: transform; }
+  .gradient-text { background: linear-gradient(100deg, #fff 5%, #a5f3fc 48%, #c4b5fd 95%); background-clip: text; color: transparent; }
+  .aurora-line { background: linear-gradient(90deg, transparent, #22d3ee, #a78bfa, transparent); background-size: 200% 100%; animation: aurora 6s ease-in-out infinite; }
+  @keyframes aurora { 0%, 100% { background-position: 0% 50%; opacity: .55; } 50% { background-position: 100% 50%; opacity: 1; } }
+
+  ::selection {
+    @apply bg-white/25 text-white;
+  }
+
+  ::-webkit-scrollbar {
+    width: 10px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #09090b;
+  }
+  ::-webkit-scrollbar-thumb {
+    @apply bg-zinc-800 rounded-full border-2 border-[#09090b];
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    @apply bg-zinc-600;
+  }
+
+  :focus-visible {
+    @apply outline-none ring-2 ring-white/70 ring-offset-2 ring-offset-[#09090b];
+  }
+}
+
+@layer utilities {
+  .glass {
+    @apply border border-white/10 bg-white/[0.03] backdrop-blur-md;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+  .pointer-aura { display: none; }
+}
